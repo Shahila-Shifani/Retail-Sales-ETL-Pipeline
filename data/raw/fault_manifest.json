@@ -1,0 +1,2026 @@
+{
+ "seed": 20260701,
+ "rows": {
+  "customers": {
+   "rows_in_file": 223
+  },
+  "products": {
+   "rows_in_file": 53
+  },
+  "orders": {
+   "rows_in_file": 440
+  },
+  "order_details": {
+   "rows_in_file": 976
+  }
+ },
+ "fault_counts": {
+  "customers.date_before_2015": 1,
+  "customers.date_format": 10,
+  "customers.duplicate_email_new_id": 3,
+  "customers.exact_duplicate": 6,
+  "customers.extra_field": 1,
+  "customers.future_date": 1,
+  "customers.id_not_numeric": 1,
+  "customers.id_not_whole_number": 1,
+  "customers.inconsistent_text": 12,
+  "customers.invalid_date": 5,
+  "customers.invalid_email": 6,
+  "customers.missing_city": 2,
+  "customers.missing_email": 3,
+  "customers.missing_first_name": 2,
+  "customers.same_id_different_data": 3,
+  "order_details.exact_duplicate": 3,
+  "order_details.extra_field": 1,
+  "order_details.line_of_rejected_order": 13,
+  "order_details.missing_price": 1,
+  "order_details.missing_product_id": 1,
+  "order_details.missing_quantity": 1,
+  "order_details.negative_price": 1,
+  "order_details.negative_quantity": 2,
+  "order_details.order_not_in_source": 1,
+  "order_details.order_was_rejected": 2,
+  "order_details.price_above_list": 1,
+  "order_details.price_not_numeric": 1,
+  "order_details.price_with_currency_text": 7,
+  "order_details.product_not_in_source": 1,
+  "order_details.product_was_rejected": 1,
+  "order_details.quantity_as_decimal_text": 7,
+  "order_details.quantity_not_numeric": 1,
+  "order_details.quantity_not_whole": 1,
+  "order_details.quantity_too_large": 1,
+  "order_details.same_id_different_data": 2,
+  "order_details.same_order_and_product_new_id": 2,
+  "order_details.zero_price": 1,
+  "order_details.zero_quantity": 1,
+  "orders.customer_id_not_numeric": 1,
+  "orders.customer_not_in_source": 1,
+  "orders.customer_was_rejected": 1,
+  "orders.date_before_2015": 1,
+  "orders.date_format": 15,
+  "orders.date_not_a_date": 1,
+  "orders.exact_duplicate": 4,
+  "orders.extra_field": 1,
+  "orders.future_date": 1,
+  "orders.inconsistent_status_text": 15,
+  "orders.invalid_date": 1,
+  "orders.invalid_status": 1,
+  "orders.missing_customer_id": 1,
+  "orders.missing_date": 1,
+  "orders.missing_status": 1,
+  "orders.order_before_registration": 2,
+  "orders.same_id_different_data": 2,
+  "products.category_spelling": 6,
+  "products.duplicate_name_new_id": 1,
+  "products.exact_duplicate": 2,
+  "products.extra_field": 1,
+  "products.extra_spaces_in_name": 4,
+  "products.missing_category": 1,
+  "products.missing_name": 1,
+  "products.negative_price": 1,
+  "products.negative_stock": 1,
+  "products.price_not_numeric": 1,
+  "products.price_with_currency_text": 5,
+  "products.same_id_different_data": 1,
+  "products.stock_as_decimal_text": 4,
+  "products.stock_not_numeric": 1,
+  "products.unknown_category": 1,
+  "products.zero_price": 1
+ },
+ "faults": [
+  {
+   "table": "customers",
+   "source_row": 6,
+   "key": "5",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2024-09-26"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 9,
+   "key": "8",
+   "fault": "invalid_email",
+   "expect": "reject",
+   "code": "invalid_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 11,
+   "key": "10",
+   "fault": "invalid_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 17,
+   "key": "16",
+   "fault": "missing_email",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 18,
+   "key": "17",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Hasitha",
+    "last_name": "Pathirana",
+    "city": "Colombo",
+    "email": "hasitha.pathirana17@outlook.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 21,
+   "key": "20",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Arjun",
+    "last_name": "Amarasinghe",
+    "city": "Matara",
+    "email": "arjun.amarasinghe20@yahoo.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 30,
+   "key": "29",
+   "fault": "date_before_2015",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 31,
+   "key": "30",
+   "fault": "invalid_email",
+   "expect": "reject",
+   "code": "invalid_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 33,
+   "key": "32",
+   "fault": "future_date",
+   "expect": "reject",
+   "code": "future_date",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 50,
+   "key": "49",
+   "fault": "invalid_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 54,
+   "key": "53",
+   "fault": "missing_first_name",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 57,
+   "key": "12.5",
+   "fault": "id_not_whole_number",
+   "expect": "reject",
+   "code": "invalid_integer",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 62,
+   "key": "61",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Anushka",
+    "last_name": "Gamage",
+    "city": "Colombo",
+    "email": "anushka.gamage61@gmail.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 63,
+   "key": "62",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-11-04"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 71,
+   "key": "18",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 74,
+   "key": "72",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-02-09"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 75,
+   "key": "73",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Dinesh",
+    "last_name": "Fernando",
+    "city": "Colombo",
+    "email": "dinesh.fernando73@hotmail.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 76,
+   "key": "74",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-07-15"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 80,
+   "key": "78",
+   "fault": "invalid_email",
+   "expect": "reject",
+   "code": "invalid_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 94,
+   "key": "92",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-01-27"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 103,
+   "key": "57",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 104,
+   "key": "902",
+   "fault": "duplicate_email_new_id",
+   "expect": "reject",
+   "code": "duplicate_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 111,
+   "key": "107",
+   "fault": "invalid_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 115,
+   "key": "111",
+   "fault": "invalid_email",
+   "expect": "reject",
+   "code": "invalid_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 118,
+   "key": "22",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 119,
+   "key": "114",
+   "fault": "missing_email",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 130,
+   "key": "125",
+   "fault": "missing_first_name",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 131,
+   "key": "126",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-02-12"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 132,
+   "key": "127",
+   "fault": "invalid_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 133,
+   "key": "128",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Nirmala",
+    "last_name": "Liyanage",
+    "city": "Nuwara Eliya",
+    "email": "nirmala.liyanage128@gmail.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 136,
+   "key": "129",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 149,
+   "key": "143",
+   "fault": "invalid_email",
+   "expect": "reject",
+   "code": "invalid_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 155,
+   "key": "903",
+   "fault": "duplicate_email_new_id",
+   "expect": "reject",
+   "code": "duplicate_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 157,
+   "key": "150",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Nimal",
+    "last_name": "Nadarajah",
+    "city": "Ratnapura",
+    "email": "nimal.nadarajah150@outlook.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 158,
+   "key": "151",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Priya",
+    "last_name": "Amarasinghe",
+    "city": "Kalutara",
+    "email": "priya.amarasinghe151@outlook.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 161,
+   "key": "154",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Menaka",
+    "last_name": "Tennakoon",
+    "city": "Negombo",
+    "email": "menaka.tennakoon154@gmail.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 164,
+   "key": "157",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Dilshan",
+    "last_name": "Liyanage",
+    "city": "Colombo",
+    "email": "dilshan.liyanage157@hotmail.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 166,
+   "key": "159",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Kasun",
+    "last_name": "Ekanayake",
+    "city": "Colombo",
+    "email": "kasun.ekanayake159@yahoo.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 167,
+   "key": "160",
+   "fault": "missing_city",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 170,
+   "key": "163",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Shanika",
+    "last_name": "Rajapaksa",
+    "city": "Galle",
+    "email": "shanika.rajapaksa163@hotmail.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 171,
+   "key": "135",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 173,
+   "key": "164",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 179,
+   "key": "41",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 182,
+   "key": "172",
+   "fault": "inconsistent_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "first_name": "Nimal",
+    "last_name": "Samarasinghe",
+    "city": "Galle",
+    "email": "nimal.samarasinghe172@outlook.com"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 184,
+   "key": "174",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2026-01-13"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 189,
+   "key": "950",
+   "fault": "extra_field",
+   "expect": "reject",
+   "code": "malformed_row",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 194,
+   "key": "ABC",
+   "fault": "id_not_numeric",
+   "expect": "reject",
+   "code": "invalid_integer",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 198,
+   "key": "177",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 205,
+   "key": "193",
+   "fault": "missing_email",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 207,
+   "key": "195",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-10-25"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 208,
+   "key": "901",
+   "fault": "duplicate_email_new_id",
+   "expect": "reject",
+   "code": "duplicate_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 209,
+   "key": "196",
+   "fault": "invalid_email",
+   "expect": "reject",
+   "code": "invalid_email",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 210,
+   "key": "197",
+   "fault": "invalid_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 211,
+   "key": "198",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2024-12-07"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 215,
+   "key": "202",
+   "fault": "missing_city",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "customers",
+   "source_row": 219,
+   "key": "206",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "registration_date": "2025-07-12"
+   }
+  },
+  {
+   "table": "customers",
+   "source_row": 224,
+   "key": "210",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 3,
+   "key": "2",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "price": "8990.00"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 7,
+   "key": "6",
+   "fault": "category_spelling",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "category": "Electronics"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 8,
+   "key": "7",
+   "fault": "extra_spaces_in_name",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "product_name": "Portable SSD 1TB"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 9,
+   "key": "8",
+   "fault": "extra_spaces_in_name",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "product_name": "Smart LED Bulb"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 10,
+   "key": "9",
+   "fault": "stock_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "stock_quantity": "117"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 11,
+   "key": "10",
+   "fault": "stock_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "stock_quantity": "221"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 12,
+   "key": "11",
+   "fault": "category_spelling",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "category": "Home & Kitchen"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 13,
+   "key": "12",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "price": "1850.00"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 17,
+   "key": "16",
+   "fault": "category_spelling",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "category": "Home & Kitchen"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 20,
+   "key": "19",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "price": "6500.00"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 21,
+   "key": "15",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 22,
+   "key": "951",
+   "fault": "extra_field",
+   "expect": "reject",
+   "code": "malformed_row",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 23,
+   "key": "20",
+   "fault": "category_spelling",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "category": "Fashion"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 25,
+   "key": "22",
+   "fault": "category_spelling",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "category": "Fashion"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 26,
+   "key": "23",
+   "fault": "extra_spaces_in_name",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "product_name": "Backpack 15L"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 27,
+   "key": "24",
+   "fault": "extra_spaces_in_name",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "product_name": "Sunglasses"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 30,
+   "key": "27",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "price": "2950.00"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 31,
+   "key": "28",
+   "fault": "category_spelling",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "category": "Grocery"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 33,
+   "key": "30",
+   "fault": "stock_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "stock_quantity": "139"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 34,
+   "key": "31",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "price": "720.00"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 40,
+   "key": "37",
+   "fault": "stock_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "stock_quantity": "183"
+   }
+  },
+  {
+   "table": "products",
+   "source_row": 41,
+   "key": "901",
+   "fault": "duplicate_name_new_id",
+   "expect": "reject",
+   "code": "duplicate_name",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 42,
+   "key": "38",
+   "fault": "negative_price",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 43,
+   "key": "39",
+   "fault": "zero_price",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 44,
+   "key": "40",
+   "fault": "price_not_numeric",
+   "expect": "reject",
+   "code": "invalid_number",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 45,
+   "key": "41",
+   "fault": "unknown_category",
+   "expect": "reject",
+   "code": "invalid_value",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 46,
+   "key": "42",
+   "fault": "missing_category",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 47,
+   "key": "43",
+   "fault": "negative_stock",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 48,
+   "key": "44",
+   "fault": "stock_not_numeric",
+   "expect": "reject",
+   "code": "invalid_integer",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 49,
+   "key": "45",
+   "fault": "missing_name",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 51,
+   "key": "34",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "products",
+   "source_row": 53,
+   "key": "36",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 42,
+   "key": "41",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-03-19"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 57,
+   "key": "56",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-04-11"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 65,
+   "key": "1013",
+   "fault": "order_before_registration",
+   "expect": "reject",
+   "code": "business_rule",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 68,
+   "key": "66",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 69,
+   "key": "1007",
+   "fault": "missing_status",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 71,
+   "key": "68",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-04-21"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 74,
+   "key": "71",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-04-23"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 80,
+   "key": "1001",
+   "fault": "invalid_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 92,
+   "key": "88",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-05-19"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 117,
+   "key": "113",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 121,
+   "key": "117",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Cancelled"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 124,
+   "key": "120",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 141,
+   "key": "1005",
+   "fault": "date_before_2015",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 145,
+   "key": "140",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-07-28"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 152,
+   "key": "147",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-08-06"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 175,
+   "key": "1009",
+   "fault": "customer_not_in_source",
+   "expect": "reject",
+   "code": "fk_missing_parent",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 191,
+   "key": "185",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Cancelled"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 200,
+   "key": "194",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-10-16"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 205,
+   "key": "199",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 207,
+   "key": "201",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-10-22"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 223,
+   "key": "217",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 225,
+   "key": "219",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 229,
+   "key": "223",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-11-14"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 236,
+   "key": "1006",
+   "fault": "invalid_status",
+   "expect": "reject",
+   "code": "invalid_value",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 243,
+   "key": "236",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-12-01"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 253,
+   "key": "246",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2025-12-06"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 258,
+   "key": "1002",
+   "fault": "date_not_a_date",
+   "expect": "reject",
+   "code": "invalid_date",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 262,
+   "key": "198",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 264,
+   "key": "1011",
+   "fault": "customer_was_rejected",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 270,
+   "key": "260",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 274,
+   "key": "45",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 286,
+   "key": "1003",
+   "fault": "missing_date",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 294,
+   "key": "282",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2026-01-06"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 301,
+   "key": "289",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2026-01-12"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 303,
+   "key": "291",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 316,
+   "key": "138",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 318,
+   "key": "305",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 319,
+   "key": "1010",
+   "fault": "customer_id_not_numeric",
+   "expect": "reject",
+   "code": "invalid_integer",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 322,
+   "key": "1008",
+   "fault": "missing_customer_id",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 350,
+   "key": "335",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 362,
+   "key": "1012",
+   "fault": "order_before_registration",
+   "expect": "reject",
+   "code": "business_rule",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 365,
+   "key": "1100",
+   "fault": "extra_field",
+   "expect": "reject",
+   "code": "malformed_row",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 367,
+   "key": "350",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 373,
+   "key": "356",
+   "fault": "date_format",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_date": "2026-03-27"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 385,
+   "key": "351",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 390,
+   "key": "313",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 394,
+   "key": "375",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 414,
+   "key": "1004",
+   "fault": "future_date",
+   "expect": "reject",
+   "code": "future_date",
+   "expected": {}
+  },
+  {
+   "table": "orders",
+   "source_row": 423,
+   "key": "403",
+   "fault": "inconsistent_status_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "order_status": "Completed"
+   }
+  },
+  {
+   "table": "orders",
+   "source_row": 438,
+   "key": "416",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 18,
+   "key": "17",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "4200.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 23,
+   "key": "5016",
+   "fault": "zero_quantity",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 77,
+   "key": "5030",
+   "fault": "order_was_rejected",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 88,
+   "key": "5029",
+   "fault": "order_not_in_source",
+   "expect": "reject",
+   "code": "fk_missing_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 97,
+   "key": "5004",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 101,
+   "key": "5031",
+   "fault": "order_was_rejected",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 103,
+   "key": "97",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "24900.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 111,
+   "key": "5020",
+   "fault": "missing_quantity",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 113,
+   "key": "5025",
+   "fault": "price_above_list",
+   "expect": "reject",
+   "code": "business_rule",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 207,
+   "key": "5002",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 236,
+   "key": "5023",
+   "fault": "price_not_numeric",
+   "expect": "reject",
+   "code": "invalid_number",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 237,
+   "key": "7001",
+   "fault": "extra_field",
+   "expect": "reject",
+   "code": "malformed_row",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 242,
+   "key": "5001",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 251,
+   "key": "5015",
+   "fault": "negative_quantity",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 254,
+   "key": "5008",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 262,
+   "key": "5003",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 267,
+   "key": "252",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "650.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 287,
+   "key": "5007",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 289,
+   "key": "273",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "2"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 304,
+   "key": "288",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "1980.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 347,
+   "key": "331",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "1"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 358,
+   "key": "5009",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 403,
+   "key": "5006",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 439,
+   "key": "5021",
+   "fault": "negative_price",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 446,
+   "key": "5028",
+   "fault": "missing_product_id",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 457,
+   "key": "437",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "1"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 471,
+   "key": "5022",
+   "fault": "zero_price",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 544,
+   "key": "5014",
+   "fault": "negative_quantity",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 571,
+   "key": "5026",
+   "fault": "product_not_in_source",
+   "expect": "reject",
+   "code": "fk_missing_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 580,
+   "key": "5013",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 587,
+   "key": "5024",
+   "fault": "missing_price",
+   "expect": "reject",
+   "code": "missing_value",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 597,
+   "key": "572",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "1"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 617,
+   "key": "6001",
+   "fault": "same_order_and_product_new_id",
+   "expect": "reject",
+   "code": "duplicate_order_product",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 623,
+   "key": "597",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "7800.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 655,
+   "key": "629",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "2"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 669,
+   "key": "5011",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 773,
+   "key": "746",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "1590.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 792,
+   "key": "5005",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 799,
+   "key": "5010",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 825,
+   "key": "5018",
+   "fault": "quantity_not_whole",
+   "expect": "reject",
+   "code": "invalid_integer",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 829,
+   "key": "5027",
+   "fault": "product_was_rejected",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 837,
+   "key": "5012",
+   "fault": "line_of_rejected_order",
+   "expect": "reject",
+   "code": "fk_rejected_parent",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 840,
+   "key": "808",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "1"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 874,
+   "key": "842",
+   "fault": "price_with_currency_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "unit_price": "1650.00"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 885,
+   "key": "819",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 896,
+   "key": "5017",
+   "fault": "quantity_not_numeric",
+   "expect": "reject",
+   "code": "invalid_integer",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 935,
+   "key": "704",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 939,
+   "key": "555",
+   "fault": "same_id_different_data",
+   "expect": "reject",
+   "code": "duplicate_key",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 941,
+   "key": "905",
+   "fault": "quantity_as_decimal_text",
+   "expect": "clean",
+   "code": null,
+   "expected": {
+    "quantity": "1"
+   }
+  },
+  {
+   "table": "order_details",
+   "source_row": 943,
+   "key": "899",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 951,
+   "key": "5019",
+   "fault": "quantity_too_large",
+   "expect": "reject",
+   "code": "out_of_range",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 958,
+   "key": "6002",
+   "fault": "same_order_and_product_new_id",
+   "expect": "reject",
+   "code": "duplicate_order_product",
+   "expected": {}
+  },
+  {
+   "table": "order_details",
+   "source_row": 968,
+   "key": "928",
+   "fault": "exact_duplicate",
+   "expect": "reject",
+   "code": "duplicate_exact",
+   "expected": {}
+  }
+ ]
+}

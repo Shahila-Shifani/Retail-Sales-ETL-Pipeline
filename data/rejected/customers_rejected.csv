@@ -1,0 +1,36 @@
+source_row,reject_reasons,customer_id,first_name,last_name,email,city,registration_date
+9,invalid_email: email='johndoe.example.com',8,Piumi,Gunasekara,johndoe.example.com,Gampaha,2025-12-02
+11,invalid_date: registration_date='not a date',10,Shanika,Perera,shanika.perera10@hotmail.com,Negombo,not a date
+17,missing_value: email is required,16,Dilani,Wijesinghe,,Kandy,2024-09-06
+30,out_of_range: registration_date 1900-01-01 is before 2015-01-01,29,Arjun,Jayasuriya,arjun.jayasuriya29@yahoo.com,Kurunegala,1900-01-01
+31,invalid_email: email='john@example',30,Ayesha,Bandara,john@example,Colombo,2024-12-04
+33,future_date: registration_date 2031-05-01 is after 2026-11-30,32,Dinesh,Wickramasinghe,dinesh.wickramasinghe32@yahoo.com,Nuwara Eliya,2031-05-01
+50,invalid_date: registration_date='0000-00-00',49,Isuru,Fernando,isuru.fernando49@outlook.com,Kandy,0000-00-00
+54,missing_value: first_name is required,53,  ,Mendis,ayesha.mendis53@hotmail.com,Nuwara Eliya,2025-04-30
+57,invalid_integer: customer_id='12.5',12.5,Fathima,Fernando,fathima.fernando56@hotmail.com,Galle,2025-02-26
+71,duplicate_exact: identical to source row 19,18,Madhavi,Jayawardena,madhavi.jayawardena18@gmail.com,Kalutara,2025-03-18
+80,invalid_email: email='@example.com',78,Dilani,Samarasinghe,@example.com,Colombo,2025-07-24
+103,duplicate_exact: identical to source row 58,57,Dinesh,Gunasekara,dinesh.gunasekara57@gmail.com,Galle,2026-03-03
+104,duplicate_email: email 'shanika.abeysekera24@yahoo.com' already used by source row 25,902,Shanika,Abeysekera,SHANIKA.ABEYSEKERA24@YAHOO.COM,Ratnapura,2025-05-09
+111,invalid_date: registration_date='2025-13-01',107,Dilani,Mohamed,dilani.mohamed107@hotmail.com,Colombo,2025-13-01
+115,invalid_email: email='john@@example.com',111,Nirmala,Ratnayake,john@@example.com,Gampaha,2025-03-22
+118,duplicate_exact: identical to source row 23,22,Sampath,Dissanayake,sampath.dissanayake22@hotmail.com,Colombo,2024-10-16
+119,missing_value: email is required,114,Priya,Abeysekera,,Negombo,2024-12-19
+130,missing_value: first_name is required,125,  ,Dissanayake,kumar.dissanayake125@yahoo.com,Kurunegala,2025-11-06
+132,invalid_date: registration_date='31/04/2025',127,Amal,Sivakumar,amal.sivakumar127@outlook.com,Kandy,31/04/2025
+136,duplicate_key: customer_id 129 already used by source row 134,129,Dinesh,Perera,changed.dinesh.perera129@yahoo.com,Nuwara Eliya,2026-03-23
+149,invalid_email: email='john.doe@',143,Hasitha,Jayawardena,john.doe@,Negombo,2025-09-06
+155,duplicate_email: email 'nadeesha.gunasekara96@outlook.com' already used by source row 98,903,Nadeesha,Gunasekara,NADEESHA.GUNASEKARA96@OUTLOOK.COM,Ratnapura,2025-03-06
+167,missing_value: city is required,160,Anushka,Wijesinghe,anushka.wijesinghe160@gmail.com,N/A,2026-04-25
+171,duplicate_key: customer_id 135 already used by source row 141,135,Dilshan,Bandara,changed.dilshan.bandara135@yahoo.com,Colombo,2026-03-07
+173,duplicate_exact: identical to source row 172,164,Menaka,Sivakumar,menaka.sivakumar164@hotmail.com,Colombo,2025-11-10
+179,duplicate_exact: identical to source row 42,41,Prasad,Mendis,prasad.mendis41@yahoo.com,Jaffna,2026-02-12
+189,"malformed_row: expected 6 fields, found 7: 950,Tharindu,Fernando,extra.field@example.com,Kandy,2025-12-03,UNEXPECTED_EXTRA_FIELD",,,,,,
+194,invalid_integer: customer_id='ABC',ABC,Janaka,Silva,janaka.silva183@gmail.com,Colombo,2024-11-12
+198,duplicate_key: customer_id 177 already used by source row 187,177,Nuwan,Silva,changed.nuwan.silva177@gmail.com,Colombo,2024-12-12
+205,missing_value: email is required,193,Amal,Rajapaksa,,Gampaha,2024-12-15
+208,duplicate_email: email 'sachini.sivakumar182@gmail.com' already used by source row 193,901,Sachini,Sivakumar,SACHINI.SIVAKUMAR182@GMAIL.COM,Kurunegala,2024-11-07
+209,invalid_email: email='john doe@example.com',196,Arjun,Herath,john doe@example.com,Negombo,2024-11-20
+210,invalid_date: registration_date='2025-02-30',197,Thilini,Dissanayake,thilini.dissanayake197@outlook.com,Negombo,2025-02-30
+215,missing_value: city is required,202,Hasitha,Perera,hasitha.perera202@yahoo.com,N/A,2025-12-22
+224,duplicate_exact: identical to source row 223,210,Chamara,Wijesinghe,chamara.wijesinghe210@hotmail.com,Anuradhapura,2026-01-17

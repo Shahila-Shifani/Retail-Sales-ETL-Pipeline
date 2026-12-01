@@ -1,0 +1,41 @@
+source_row,product_id,product_name,category,price,stock_quantity
+2,1,Wireless Mouse,Electronics,3490.00,211
+3,2,Bluetooth Earbuds,Electronics,8990.00,141
+4,3,USB-C Charging Cable,Electronics,1290.00,56
+5,4,Power Bank 20000mAh,Electronics,6490.00,188
+6,5,Mechanical Keyboard,Electronics,14900.00,25
+7,6,27-inch Monitor,Electronics,54900.00,37
+8,7,Portable SSD 1TB,Electronics,28500.00,152
+9,8,Smart LED Bulb,Electronics,1590.00,219
+10,9,Electric Kettle 1.7L,Home & Kitchen,6900.00,117
+11,10,Rice Cooker 1.8L,Home & Kitchen,11500.00,221
+12,11,Non-Stick Frying Pan,Home & Kitchen,3200.00,38
+13,12,Stainless Steel Water Bottle,Home & Kitchen,1850.00,261
+14,13,Air Fryer 4L,Home & Kitchen,24900.00,23
+15,14,Cotton Bed Sheet Set,Home & Kitchen,5400.00,119
+16,15,Food Storage Container Set,Home & Kitchen,2650.00,144
+17,16,Blender 600W,Home & Kitchen,9800.00,179
+18,17,Men's Cotton T-Shirt,Fashion,1950.00,227
+19,18,Women's Linen Shirt,Fashion,3900.00,209
+20,19,Denim Jeans,Fashion,6500.00,168
+23,20,Canvas Sneakers,Fashion,7800.00,195
+24,21,Leather Wallet,Fashion,4200.00,165
+25,22,Cotton Sarong,Fashion,2800.00,252
+26,23,Backpack 15L,Fashion,5900.00,161
+27,24,Sunglasses,Fashion,3600.00,178
+28,25,Ceylon Black Tea 400g,Grocery,1250.00,184
+29,26,Coconut Oil 1L,Grocery,1650.00,60
+30,27,Basmati Rice 5kg,Grocery,2950.00,84
+31,28,Cashew Nuts 250g,Grocery,1850.00,149
+32,29,Ground Spice Mix 200g,Grocery,650.00,131
+33,30,Instant Coffee 200g,Grocery,1980.00,139
+34,31,Dark Chocolate 100g,Grocery,720.00,117
+35,32,Yoga Mat,Sports & Outdoors,4500.00,153
+36,33,Cricket Bat Kashmir Willow,Sports & Outdoors,12500.00,64
+37,34,Badminton Racket Set,Sports & Outdoors,6800.00,47
+38,35,Running Shoes,Sports & Outdoors,14900.00,175
+39,36,Dumbbell Set 10kg,Sports & Outdoors,8900.00,203
+40,37,Skipping Rope,Sports & Outdoors,950.00,183
+50,46,Wall Clock,Home & Kitchen,2300.00,161
+52,47,Notebook Stand,Electronics,3100.00,250
+54,48,Travel Mug,Home & Kitchen,1700.00,91

@@ -1,0 +1,14 @@
+source_row,reject_reasons,product_id,product_name,category,price,stock_quantity
+21,duplicate_exact: identical to source row 16,15,Food Storage Container Set,Home & Kitchen,2650.00,144
+22,"malformed_row: expected 5 fields, found 6: 951,Extra Field Item,Electronics,3490.00,211,UNEXPECTED_EXTRA_FIELD",,,,,
+41,duplicate_name: product_name 'dumbbell set 10kg' already used by source row 39,901,DUMBBELL SET 10KG,Sports & Outdoors,8900.00,203
+42,out_of_range: price=-1500 (allowed 0.01 to 5000000),38,A4 Notebook Pack of 5,Stationery & Office,-1500,291
+43,out_of_range: price=0 (allowed 0.01 to 5000000),39,Gel Pen Box of 12,Stationery & Office,0,72
+44,invalid_number: price='free',40,Desk Organizer,Stationery & Office,free,219
+45,invalid_value: category='Furniture' is not an allowed value,41,Scientific Calculator,Furniture,5200.00,162
+46,missing_value: category is required,42,Highlighter Set,,780.00,36
+47,out_of_range: stock_quantity=-5 (allowed 0 to 100000),43,Laptop Sleeve 15 inch,Stationery & Office,3400.00,-5
+48,invalid_integer: stock_quantity='many',44,Camping Torch,Sports & Outdoors,2100.00,many
+49,missing_value: product_name is required,45,,Stationery & Office,6900.00,118
+51,duplicate_exact: identical to source row 37,34,Badminton Racket Set,Sports & Outdoors,6800.00,47
+53,duplicate_key: product_id 36 already used by source row 39,36,Dumbbell Set 10kg,Sports & Outdoors,100.00,203

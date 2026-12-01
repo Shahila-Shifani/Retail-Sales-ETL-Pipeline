@@ -1,0 +1,40 @@
+source_row,reject_reasons,order_detail_id,order_id,product_id,quantity,unit_price
+23,out_of_range: quantity=0 (allowed 1 to 1000),5016,418,6,0,54900.00
+77,fk_rejected_parent: order_id=1003 belongs to a rejected order record,5030,1003,34,1,6800.00
+88,fk_missing_parent: order_id=99999 not found in source order,5029,99999,16,1,9800.00
+97,fk_rejected_parent: order_id=1004 belongs to a rejected order record,5004,1004,33,2,12500.00
+101,fk_rejected_parent: order_id=1003 belongs to a rejected order record,5031,1003,30,1,1980.00
+111,missing_value: quantity is required,5020,323,12,,1850.00
+113,business_rule: unit_price 5235 is above the product's list price 3490,5025,371,1,1,5235.00
+207,fk_rejected_parent: order_id=1002 belongs to a rejected order record,5002,1002,19,2,6500.00
+236,invalid_number: unit_price='abc',5023,166,1,1,abc
+237,"malformed_row: expected 5 fields, found 6: 7001,1,20,2,7800.00,UNEXPECTED_EXTRA_FIELD",,,,,
+242,fk_rejected_parent: order_id=1001 belongs to a rejected order record,5001,1001,36,2,8900.00
+251,out_of_range: quantity=-1 (allowed 1 to 1000),5015,37,33,-1,12500.00
+254,fk_rejected_parent: order_id=1008 belongs to a rejected order record,5008,1008,22,2,2800.00
+262,fk_rejected_parent: order_id=1003 belongs to a rejected order record,5003,1003,10,2,11500.00
+287,fk_rejected_parent: order_id=1007 belongs to a rejected order record,5007,1007,14,2,5400.00
+358,fk_rejected_parent: order_id=1009 belongs to a rejected order record,5009,1009,26,2,1650.00
+403,fk_rejected_parent: order_id=1006 belongs to a rejected order record,5006,1006,12,2,1850.00
+439,out_of_range: unit_price=-250 (allowed 0.01 to 5000000),5021,156,14,1,-250.00
+446,missing_value: product_id is required,5028,382,,1,7800.00
+471,out_of_range: unit_price=0 (allowed 0.01 to 5000000),5022,365,34,1,0
+544,out_of_range: quantity=-2 (allowed 1 to 1000),5014,80,8,-2,1590.00
+571,fk_missing_parent: product_id=9999.0 not found in source product,5026,40,9999,1,500.00
+580,fk_rejected_parent: order_id=1013 belongs to a rejected order record,5013,1013,17,2,1950.00
+587,missing_value: unit_price is required,5024,183,23,1,
+617,"duplicate_order_product: (order_id, product_id) (73, 19) already used by source row 164",6001,73,19,1,6500.00
+669,fk_rejected_parent: order_id=1011 belongs to a rejected order record,5011,1011,16,2,9800.00
+792,fk_rejected_parent: order_id=1005 belongs to a rejected order record,5005,1005,16,2,9800.00
+799,fk_rejected_parent: order_id=1010 belongs to a rejected order record,5010,1010,3,2,1290.00
+825,invalid_integer: quantity='2.5',5018,300,30,2.5,1980.00
+829,fk_rejected_parent: product_id=38.0 belongs to a rejected product record,5027,38,38,1,500.00
+837,fk_rejected_parent: order_id=1012 belongs to a rejected order record,5012,1012,7,2,28500.00
+885,duplicate_key: order_detail_id 819 already used by source row 851,819,368,28,9,1850.00
+896,invalid_integer: quantity='two',5017,262,23,two,5900.00
+935,duplicate_exact: identical to source row 731,704,314,1,1,3490.00
+939,duplicate_key: order_detail_id 555 already used by source row 578,555,247,37,9,950.00
+943,duplicate_exact: identical to source row 933,899,402,1,1,3490.00
+951,out_of_range: quantity=5000 (allowed 1 to 1000),5019,267,10,5000,11500.00
+958,"duplicate_order_product: (order_id, product_id) (358, 27) already used by source row 833",6002,358,27,1,2950.00
+968,duplicate_exact: identical to source row 967,928,415,6,1,54900.00
